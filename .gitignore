@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# Fichiers d'éditeur
+.vscode/
+.idea/
+*.swp
+
+# Divers
+.env
